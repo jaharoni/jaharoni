@@ -4,7 +4,7 @@
 
 ### Justin Aharoni (`@jaharoni`)
 **Principal Systems & AI Architect · Creative Technologist & Visual Storyteller**  
-New York · [justinaharoni.com](https://justinaharoni.com) · [Inception Engine Systems](https://inceptionengine.systems) · [Medium Essays](https://medium.com/@jaharoni) · [Contact](https://justinaharoni.com/contact) · [@WholeTroutMedia](https://github.com/WholeTroutMedia) · [Hugging Face](https://huggingface.co/jaharoni) · [LinkedIn](https://www.linkedin.com/in/justinaharoni)
+New York · [justinaharoni.com](https://justinaharoni.com) · [@Inception-Engine-Systems](https://github.com/Inception-Engine-Systems) · [Medium Essays](https://medium.com/@jaharoni) · [Contact](https://justinaharoni.com/contact) · [@WholeTroutMedia](https://github.com/WholeTroutMedia) · [Hugging Face](https://huggingface.co/jaharoni) · [LinkedIn](https://www.linkedin.com/in/justinaharoni)
 
 Architecting high-concurrency distributed systems, applied AI & Model Context Protocol (MCP) infrastructure, spatial computing pipelines, and visual storytelling across Python, Rust, Go, TypeScript/React, C/C++, and Ruby.
 
@@ -15,7 +15,7 @@ Architecting high-concurrency distributed systems, applied AI & Model Context Pr
 | Channel | Canonical Destination | Scope |
 | :--- | :--- | :--- |
 | **Personal Website & Studio** | **[justinaharoni.com](https://justinaharoni.com)** | Architecture, commercial photography, filmmaking, essays & fine art |
-| **Inception Engine Systems** | **[inceptionengine.systems](https://inceptionengine.systems)** | Independent creative technology, applied intelligence, cinema & spatial systems lab |
+| **Inception Engine Systems** | **[github.com/Inception-Engine-Systems](https://github.com/Inception-Engine-Systems)** | Clean-room developer tools, CAD parsers & zero-setup browser micro-apps ([`ies-baseline`](https://inception-engine-systems.github.io/ies-baseline/) · [`aegis-bot-shield`](https://inception-engine-systems.github.io/aegis-bot-shield/) · [`dxf-acis`](https://inception-engine-systems.github.io/dxf-acis/) · [`nocturne-loom`](https://inception-engine-systems.github.io/nocturne-loom/)) |
 | **Field Notes & Engineering Essays** | **[medium.com/@jaharoni](https://medium.com/@jaharoni)** | Systems engineering field reports, open-source maintainer studies & essays ([RSS Feed](https://medium.com/feed/@jaharoni)) |
 | **Open-Source Engineering Ledger** | **[WholeTroutMedia/open-source-bounties](https://github.com/WholeTroutMedia/open-source-bounties)** | `100.0%` patch-covered upstream PRs, root-cause case studies & bot-defense shield |
 | **Reference Micro-Tools** | **[WholeTroutMedia/open-source-micro-tools](https://github.com/WholeTroutMedia/open-source-micro-tools)** | Zero-dependency Python/CLI & agent-native (`llms.txt` / MCP) reference utilities |
@@ -27,11 +27,11 @@ Architecting high-concurrency distributed systems, applied AI & Model Context Pr
 
 ### Field Notes & Engineering Essays ([`medium.com/@jaharoni`](https://medium.com/@jaharoni))
 
+- **[Triaging Bundled Node.js](https://medium.com/@jaharoni/triaging-bundled-node-js-0df99d805b74)**: How to audit whether RStudio’s internal Quarto Panmirror and Copilot Node.js binary opens any network sockets, and how to document reachability for security scanners.
+- **[Eliminating 6 GHz Insertion-Loss Notches in KiCad 8: Via Return Paths and Backdrilling for High-Speed Differential Pairs](https://medium.com/@jaharoni/eliminating-6-ghz-insertion-loss-notches-in-kicad-8-via-return-paths-and-backdrilling-for-967205aac454)**: Why tuning trace width and length for 85-ohm PCIe and 10G Ethernet pairs still fails SI/EMI testing when layer transitions lack symmetric ground stitching vias.
+- **[Differentiable 6G Ray Tracing With NVIDIA Sionna RT: Optimizing Reconfigurable Intelligent Surfaces via Dr.Jit](https://medium.com/@jaharoni/differentiable-6g-ray-tracing-with-nvidia-sionna-rt-optimizing-reconfigurable-intelligent-surfaces-a32ba6ac7527)**: How to backpropagate multipath channel capacity gradients through 28 GHz electromagnetic reflections to focus non-line-of-sight RF beams around urban corners.
+- **[Hardening jupyterhub/configurable-http-proxy Container Images Against Alpine Base-Layer CVEs](https://medium.com/@jaharoni/hardening-jupyterhub-configurable-http-proxy-container-images-against-alpine-base-layer-cves-91fcae2ed08d)**: Why container vulnerability scanners flag brotli-libs in node:24-alpine inside configurable-http-proxy, and how a 3-line Dockerfile upgrade patches the OS layer.
 - **[Teaching Robots to Prune Grapevines: Pairing Vision-Language-Action (VLA) Models With 500 Hz Impedance Control in ROS 2](https://medium.com/@jaharoni/teaching-robots-to-prune-grapevines-pairing-vision-language-action-vla-models-with-500-hz-9e9a5091cb13)**: In factory automation, every part arriving on a conveyor belt has the same CAD geometry within a tenth of a millimeter.
-- **[Running Rust wgpu and winit Graphics Apps on NixOS: Solving Dynamic dlopen Lookup for Vulkan and Wayland](https://medium.com/@jaharoni/running-rust-wgpu-and-winit-graphics-apps-on-nixos-solving-dynamic-dlopen-lookup-for-vulkan-and-a0290e2a2f86)**: Why cargo run compiles cleanly on NixOS but panics at startup with NoAvailableAdapter or libwayland-client.so not found, and how LD_LIBRARY_PATH / autoPatchelfHook fixes it.
-- **[Structuring Modular Launch Files in ROS 2: Subsystem Composition, YAML Parameter Profiles, and OpaqueFunction](https://medium.com/@jaharoni/structuring-modular-launch-files-in-ros-2-subsystem-composition-yaml-parameter-profiles-and-e6bccdbb7dcc)**: In Open Robotics Discourse Thread #57914 (Original in Portuguese), developers ran into a blocking issue at the intersection of ROS 2, Python, Robotics: Translated from Portuguese.
-- **[Stopping Charge Sloshing in Transition-Metal Oxide Slabs: A Two-Stage DFT+U Convergence Protocol in VASP and pymatgen](https://medium.com/@jaharoni/stopping-charge-sloshing-in-transition-metal-oxide-slabs-a-two-stage-dft-u-convergence-protocol-in-e14334560a61)**: Why open-shell 3d/4f surface slabs get trapped in BRMIX and metastable d-orbital occupancy valleys, and how to stabilize SCF convergence deterministically.
-- **[Computing Finite-Temperature Phase Diagrams and Energy Above Hull in Pymatgen With SISSO Gibbs Descriptors](https://medium.com/@jaharoni/computing-finite-temperature-phase-diagrams-and-energy-above-hull-in-pymatgen-with-sisso-gibbs-b040d9c533c4)**: How to transform 0 K Materials Project DFT enthalpies into finite-temperature Gibbs free energies (300 K to 2000 K) using GibbsComputedStructureEntry.
 
 ---
 
