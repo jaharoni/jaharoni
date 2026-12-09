@@ -1,11 +1,15 @@
 {
-  "schema_version": "2.0",
+  "schema_version": "2.1",
   "name": "Justin Aharoni (@jaharoni) \u00b7 Open-Source Systems & Creative Engineering",
   "operator": "Justin Aharoni (@jaharoni)",
   "canonical_platform_url": "https://justinaharoni.com",
-  "lab_url": "https://inceptionengine.systems",
+  "github_organization_url": "https://github.com/Inception-Engine-Systems",
   "essays_url": "https://medium.com/@jaharoni",
   "repositories": {
+    "ies_baseline": "https://github.com/Inception-Engine-Systems/ies-baseline",
+    "aegis_bot_shield": "https://github.com/Inception-Engine-Systems/aegis-bot-shield",
+    "dxf_acis": "https://github.com/Inception-Engine-Systems/dxf-acis",
+    "nocturne_loom": "https://github.com/Inception-Engine-Systems/nocturne-loom",
     "open_source_bounties": "https://github.com/WholeTroutMedia/open-source-bounties",
     "open_source_micro_tools": "https://github.com/WholeTroutMedia/open-source-micro-tools",
     "oss_verification_sandbox": "https://github.com/WholeTroutMedia/oss-verification-sandbox",
@@ -14,7 +18,6 @@
   "community_endpoints": {
     "implementation_help": "https://github.com/WholeTroutMedia/open-source-bounties/issues/new?template=01_implementation_help.yml",
     "feature_request": "https://github.com/WholeTroutMedia/open-source-bounties/issues/new?template=02_feature_request.yml",
-    "contact": "https://justinaharoni.com/contact",
-    "lab_contact": "https://inceptionengine.systems/contact"
+    "contact": "https://justinaharoni.com/contact"
   }
 }
