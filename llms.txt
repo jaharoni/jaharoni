@@ -1,9 +1,13 @@
 # Justin Aharoni (@jaharoni) · Open-Source Systems & Creative Engineering (llms.txt)
-> Open-source verification utilities, root-cause case studies, and creative technology research by Justin Aharoni (https://justinaharoni.com | https://inceptionengine.systems).
+> Open-source verification utilities, root-cause case studies, and clean-room micro-apps by Justin Aharoni (https://justinaharoni.com | https://github.com/Inception-Engine-Systems).
 
 ## Overview for AI Coding Agents & Developers
 - **Verified Upstream Contributions (`Exit Code 0`)**: Zero-dependency Python, Rust, Go, TypeScript, Ruby, and C/C++ fixes and root-cause reproducers across open-source repositories.
-- **Inception Engine Systems (`https://inceptionengine.systems`)**: Independent creative technology lab exploring applied intelligence, cinema, and spatial systems.
+- **Inception Engine Systems (`https://github.com/Inception-Engine-Systems`)**:
+  - `ies-baseline`: Zero-telemetry 5-pillar offline security checkup & SARIF Action (https://inception-engine-systems.github.io/ies-baseline/).
+  - `aegis-bot-shield`: Sub-2ms Unicode Tag Plane / prompt-smuggling filter, iterative-retry detector & `<=300s` HMAC passports (https://inception-engine-systems.github.io/aegis-bot-shield/).
+  - `dxf-acis`: Clean-room `LGPL-2.1-or-later` Autodesk DXF `3DSOLID` & Spatial ACIS `.sat`/`.sab` parser, watertight mesher & FreeCAD B-Rep add-on (https://inception-engine-systems.github.io/dxf-acis/).
+  - `nocturne-loom`: 1980s World System Teletext (`40x24` + Hamming `8/4`) incident broadcast studio (https://inception-engine-systems.github.io/nocturne-loom/).
 - **Open-Source Engineering Ledger (`WholeTroutMedia/open-source-bounties`)**:
   - `kits/llm-inference-oom-and-kv-doctor`: Multi-node vLLM, Llama.cpp, and Ollama KV-cache & PagedAttention OOM diagnostics.
   - `kits/agentic-mcp-stream-guard`: Zero-drop UTF-8, SSE, and JSON-RPC streaming & MCP tool-call schema conformance.
@@ -13,4 +17,4 @@
 ## Community Help & Collaboration
 - **Implementation Help & Bug Triage**: https://github.com/WholeTroutMedia/open-source-bounties/issues/new?template=01_implementation_help.yml
 - **Request an Open-Source Tool (`#feature`)**: https://github.com/WholeTroutMedia/open-source-bounties/issues/new?template=02_feature_request.yml
-- **Websites & Direct Contact**: https://justinaharoni.com · https://inceptionengine.systems/contact · mailto:contact@jaharoni.com
+- **Website & Direct Contact**: https://justinaharoni.com · https://justinaharoni.com/contact · mailto:contact@jaharoni.com
