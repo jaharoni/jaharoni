@@ -1,11 +1,17 @@
 {
-  "schema_version": "2.1",
+  "schema_version": "2.2",
   "name": "Justin Aharoni (@jaharoni) \u00b7 Open-Source Systems & Creative Engineering",
   "operator": "Justin Aharoni (@jaharoni)",
   "canonical_platform_url": "https://justinaharoni.com",
+  "corporate_url": "https://inceptionengine.systems",
   "github_organization_url": "https://github.com/Inception-Engine-Systems",
+  "linkedin_url": "https://www.linkedin.com/in/inception-engine-systems",
   "essays_url": "https://medium.com/@jaharoni",
   "repositories": {
+    "mcp_capsules": "https://github.com/Inception-Engine-Systems/mcp-capsules",
+    "webmcp_guard": "https://github.com/Inception-Engine-Systems/webmcp-guard",
+    "citadel_receipts": "https://github.com/Inception-Engine-Systems/citadel-receipts",
+    "proofstack_48": "https://github.com/Inception-Engine-Systems/proofstack-48",
     "ies_baseline": "https://github.com/Inception-Engine-Systems/ies-baseline",
     "aegis_bot_shield": "https://github.com/Inception-Engine-Systems/aegis-bot-shield",
     "dxf_acis": "https://github.com/Inception-Engine-Systems/dxf-acis",
